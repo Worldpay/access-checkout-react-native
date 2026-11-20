@@ -32,7 +32,7 @@ cd access-checkout-react-native-sdk
 npm install
 ```
 
-2Re-run the script used to export the SDK's types
+2. Re-run the script used to export the SDK's types
 
 ```
 cd access-checkout-react-native-sdk
