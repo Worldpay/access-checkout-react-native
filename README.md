@@ -50,7 +50,7 @@ well as the demo-app module
 * To run the demo application, open `demo-app/ios/AccessCheckoutReactNativeDemo.xcodeproj` in XCode.
 
 ### ReactNative
-* To work on the ReactNative part of the demo application, open the root directory in IntelliJ and you can work in `demo-app/src`
+* To work on the ReactNative part of the demo application, open the root directory in IDE and you can work in `demo-app/src`
 
 ### Running the SDK tests
 
