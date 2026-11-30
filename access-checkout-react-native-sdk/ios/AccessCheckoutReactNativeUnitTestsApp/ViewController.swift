@@ -1,10 +1,3 @@
-//
-//  ViewController.swift
-//  AccessCheckoutReactNativeUnitTestsApp
-//
-//  Created by e5610203 on 31/01/2022.
-//
-
 import UIKit
 
 class ViewController: UIViewController {
@@ -16,4 +9,3 @@ class ViewController: UIViewController {
 
 
 }
-
