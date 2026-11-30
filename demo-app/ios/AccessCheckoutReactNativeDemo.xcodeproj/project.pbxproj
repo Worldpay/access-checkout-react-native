@@ -270,7 +270,7 @@
 					"$(inherited)",
 					"$(SRCROOT)/build/generated/autolinking/headers",
 				);
-				HERMES_CLI_PATH = "/Users/e5610203/DEV/access-checkout-react-native/demo-app/node_modules/hermes-compiler/hermesc/osx-bin/hermesc";
+				HERMES_CLI_PATH = "$(SRCROOT)../node_modules/hermes-compiler/hermesc/osx-bin/hermesc";
 				INFOPLIST_FILE = AccessCheckoutReactNativeDemo/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -367,7 +367,7 @@
 					"$(inherited)",
 					"$(SRCROOT)/build/generated/autolinking/headers",
 				);
-				HERMES_CLI_PATH = "/Users/e5610203/DEV/access-checkout-react-native/demo-app/node_modules/hermes-compiler/hermesc/osx-bin/hermesc";
+				HERMES_CLI_PATH = "../node_modules/hermes-compiler/hermesc/osx-bin/hermesc";
 				INFOPLIST_FILE = AccessCheckoutReactNativeDemo/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
