@@ -20,7 +20,7 @@ import PackageDescription
 
 let package = Package(
     name: "Mockingjay",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(name: "Mockingjay", targets: ["Mockingjay"]),
     ],
