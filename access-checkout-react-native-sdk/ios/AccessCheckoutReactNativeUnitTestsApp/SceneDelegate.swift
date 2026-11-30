@@ -1,10 +1,3 @@
-//
-//  SceneDelegate.swift
-//  AccessCheckoutReactNativeUnitTestsApp
-//
-//  Created by e5610203 on 31/01/2022.
-//
-
 import UIKit
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
@@ -49,4 +42,3 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
 
 }
-
