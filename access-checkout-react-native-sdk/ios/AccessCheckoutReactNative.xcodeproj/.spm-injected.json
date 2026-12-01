@@ -62,7 +62,6 @@
     "node",
     "ios/spm-config-command.js"
   ],
-  "cxxApiDefines": [],
   "scheme": {
     "file": "AccessCheckoutReactNativeUnitTestsApp.xcscheme",
     "created": true
