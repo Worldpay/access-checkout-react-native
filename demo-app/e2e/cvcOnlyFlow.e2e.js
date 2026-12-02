@@ -5,6 +5,7 @@ const { sessionRegEx } = require('./helpers/RegularExpressions');
 const { CvcOnlyFlowPO } = require('./page-objects/CvcOnlyFlowPO');
 const { CvcOnlyFlowStatesPO } = require('./page-objects/CvcOnlyFlowStatesPO');
 const { launchAppOptimized, resetAppState } = require('./helpers/AppLifecycle');
+const { sleep } = require('./helpers/TestHelpers');
 
 describe('CVC only flow', () => {
   const view = new CvcOnlyFlowPO();
@@ -81,6 +82,30 @@ describe('CVC only flow', () => {
       await view.submit();
 
       jestExpect(await cvcSession.text()).toMatch(sessionRegEx);
+    });
+
+    describe('and session has been generated', () => {
+      beforeEach(async () => {
+        // Wait for validation to complete before submitting
+        await states.waitForSubmitButtonState(true);
+        await view.submit();
+
+        // Wait for session generation (network call)
+        await sleep(3000);
+        jestExpect(await cvcSession.text()).toMatch(sessionRegEx);
+      });
+
+      // This test is a non-regression test to cover the code that prevents validation from being re-initialised in
+      // the demo-app once a session has been generated
+      it('validation should function as normal', async () => {
+        // Remove a digit from the pan to make it invalid
+        await cvc.component().tap();
+        await cvc.component().tapBackspaceKey();
+
+        // asserts that validation functions correctly, i.e. Cvc is marked as invalid
+        await states.waitForCvcState(false);
+        jestExpect(await states.cvcIsValid()).toBe(false);
+      });
     });
   });
 });
