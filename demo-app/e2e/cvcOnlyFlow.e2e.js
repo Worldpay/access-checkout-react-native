@@ -98,7 +98,7 @@ describe('CVC only flow', () => {
       // This test is a non-regression test to cover the code that prevents validation from being re-initialised in
       // the demo-app once a session has been generated
       it('validation should function as normal', async () => {
-        // Remove a digit from the pan to make it invalid
+        // Remove a digit from the cvc to make it invalid
         await cvc.component().tap();
         await cvc.component().tapBackspaceKey();
 
