@@ -49,8 +49,10 @@
     }
   ],
   "artifactsVersionOverride": null,
-  "configCommand": null,
-  "cxxApiDefines": [],
+  "configCommand": [
+    "node",
+    "ios/spm-config-command.js"
+  ],
   "scheme": {
     "file": "AccessCheckoutReactNativeDemo.xcscheme",
     "created": false

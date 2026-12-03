@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { ScrollView, Text } from 'react-native';
 import {
   Brand,
@@ -46,6 +46,8 @@ export default function CardFlow() {
   const [cvcSession, setCvcSession] = useState('');
 
   const [error, setError] = useState<Error>();
+
+  const validationInitialisationStarted = useRef(false);
 
   const validationEventListener: CardValidationEventListener = {
     onCardBrandChanged(brand?: Brand): void {
@@ -104,6 +106,11 @@ export default function CardFlow() {
   });
 
   const onLayout = () => {
+    if (validationInitialisationStarted.current) {
+      return;
+    }
+    validationInitialisationStarted.current = true;
+
     initialiseValidation()
       .then(() => {
         console.info('Card Validation successfully initialised');
