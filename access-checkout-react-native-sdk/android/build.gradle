@@ -85,13 +85,13 @@ android {
         disable "GradleCompatible"
     }
 
-    kotlinOptions {
-        jvmTarget = "17"
-    }
-
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
+    }
+
+    publishing {
+        singleVariant("release")
     }
 
     testOptions {
@@ -99,6 +99,13 @@ android {
         unitTests {
             includeAndroidResources = true
         }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        // Kotlin 2: the deprecated `android { kotlinOptions { } }` block is replaced by the compilerOptions DSL
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
     }
 }
 
