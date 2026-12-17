@@ -22,7 +22,6 @@ With Metro running, open a new terminal window/pane from the root of your React 
 ### Android
 
 ```sh
-# Using npm
 pnpm run android
 
 ```
@@ -30,8 +29,9 @@ pnpm run android
 ### iOS
 
 ```sh
-# Using pnpm
-# This command also autolinks SPM iOS dependencies
+# installs SPM dependencies
+npx react-native spm update
+
 pnpm run ios
 ```
 
