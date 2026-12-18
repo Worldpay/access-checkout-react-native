@@ -32,11 +32,11 @@ cd access-checkout-react-native-sdk
 npm install
 ```
 
-2. Re-run the script used to export the SDK's types
+2. Install SPM dependencies (iOS)
 
 ```
 cd access-checkout-react-native-sdk
-npm run prepare
+npx react-native spm update
 ```
 
 ## Developing in this repo
